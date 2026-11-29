@@ -6,10 +6,10 @@ The project is developed and validated locally before any future deployment deci
 
 ## Current architecture
 
-- `frontend/`: React 19, TypeScript, Vite and Tailwind CSS v4. The active portfolio renders the floating navigation, cinematic Hero, About Me, Professional Snapshot, Technical Constellation Explorer, Academic Journey and Professional Credentials sections. Education and Credentials remain visible during local development even when their typed data arrays are empty. Mission Archives, Flight Path and Let's Connect remain structural placeholder sections.
+- `frontend/`: React 19, TypeScript, Vite and Tailwind CSS v4. The active portfolio renders the floating navigation, cinematic Hero, About Me, Professional Snapshot, Technical Constellation Explorer, Academic Journey, Professional Credentials and Mission Archives sections. Mission Archives includes a typed project data architecture, Featured Project showcase, responsive archive cards, derived category filtering, development-only illustrative previews and a lazy-loaded simplified `/projects/:slug` details experience. Actual professional project records remain intentionally empty until verified information is approved. Education and Credentials remain visible during local development even when their typed data arrays are empty; Flight Path and Let's Connect remain structural placeholder sections.
 - `backend/`: FastAPI, SQLAlchemy, Psycopg 3 and Alembic, with local PostgreSQL health checks proxied through Vite.
 - `frontend/src/components/space/PlanetScene.tsx` and related planet assets are preserved for a future approved phase but are not imported or mounted by the active application. Three.js dependencies remain installed but are absent from the active production bundle.
-- Phase 4.1 through Phase 4.8.2 implementation and automated validation are complete. Browser rendering, responsive behavior, accessibility interaction, network requests, performance profiling and Lighthouse measurements require manual verification.
+- Phase 4.1 through Phase 4.8.2 and Phase 5.1 through Phase 5.7 implementation and automated validation are complete. Mission Archives includes a concise lazy-loaded project details route while public project data remains empty. Direct project-route refreshes require the eventual hosting environment to rewrite unknown paths to the frontend `index.html`. Browser rendering, responsive behavior, accessibility interaction, network requests, performance profiling and Lighthouse measurements require manual verification.
 
 ## Requirements
 

@@ -62,6 +62,18 @@ The active-section hook now uses IntersectionObserver-maintained ratios for norm
 
 `CertificationsSection` reuses the same one-time `ScrollReveal` pattern for credential cards. Card hover and focus changes use restrained border, background and color transitions only; no scroll listeners, loops or expensive visual effects are added.
 
+## Phase 5.2 featured project
+
+`FeaturedProject` reuses `ScrollReveal` and uses only CSS border/background transitions for hover and focus. The component adds no scroll listener, requestAnimationFrame loop or dependency; reduced motion continues to remove transition movement through the global tokens.
+
+`ProjectCard` and `ProjectArchive` reuse the same reveal primitive. Card elevation, border emphasis and approved-image scaling are CSS-only and restrained; no pointer tracking, tilt, scroll listener or continuous loop is introduced. Reduced motion is inherited from the global motion tokens.
+
+`ProjectFilters` changes the visible card set through lightweight client-side derivation only. It does not add scroll listeners, layout animation or a new reveal loop; the shared reveal behavior remains reduced-motion compatible.
+
+`ProjectDetailsPage` is lazy-loaded and reuses the existing one-time `ScrollReveal` primitive for short page-section entrances. It adds no heavy page transition, scroll listener or continuous animation; reduced motion continues to disable unnecessary movement through the shared tokens.
+
+Phase 5.7 audit confirms Mission Archives uses only tokenized reveal, hover, focus and approved-image transitions. Category changes do not add a new animation loop or scroll listener, and route heading focus occurs independently of visual motion.
+
 ## Phase 4.7 integration audit
 
 Source-level review found the existing hero parallax, hero scroll transition, active-section observer and scroll reveals use cleanup and gating appropriate to their scopes. Approved atmospheric blur and navigation backdrop effects remain unchanged; no browser profiling measurements are available in this environment.
