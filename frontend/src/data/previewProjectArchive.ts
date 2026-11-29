@@ -1,0 +1,9 @@
+import type { Project } from './projects'
+
+// Development-only illustrative content. These records are not professional portfolio data.
+export const previewProjectArchive: readonly Project[] = [
+  { id: 'preview-archive-one', slug: 'preview-archive-one', missionNumber: 'MISSION 01', title: 'Sample Signal', shortDescription: 'Illustrative short copy for archive-card review.', category: 'other', featured: false, order: 1, status: 'completed', technologyStack: [{ name: 'Sample stack' }], caseStudyReference: '/projects/preview-archive-one?preview=design-system', confidentiality: 'redacted' },
+  { id: 'preview-archive-two', slug: 'preview-archive-two', missionNumber: 'MISSION 02', title: 'Sample Mission With a Longer Editorial Title for Layout Testing', shortDescription: 'Illustrative content with a longer description to exercise natural card height and responsive text wrapping without representing a real project.', category: 'software-engineering', featured: false, order: 2, status: 'in-progress', technologyStack: [{ name: 'Illustrative tool' }, { name: 'Sample framework' }, { name: 'Neutral platform' }], confidentiality: 'redacted' },
+  { id: 'preview-archive-three', slug: 'preview-archive-three', missionNumber: 'MISSION 03', title: 'Sample Architecture', shortDescription: 'Illustrative card with no approved visual asset.', category: 'data-engineering', featured: false, order: 3, confidentiality: 'redacted' },
+  { id: 'preview-archive-four', slug: 'preview-archive-four', missionNumber: 'MISSION 04', title: 'Sample Systems Study', shortDescription: 'Illustrative card with optional metadata variation.', category: 'machine-learning', featured: false, order: 4, status: 'archived', technologyStack: [{ name: 'Example library' }, { name: 'Example runtime' }], verifiedOutcomes: [{ label: 'Preview note', value: 'Illustrative only' }], caseStudyReference: '/projects/preview-archive-four?preview=design-system', confidentiality: 'redacted' },
+]
