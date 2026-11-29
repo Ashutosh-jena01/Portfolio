@@ -22,7 +22,7 @@ The temporary preview demonstrates typography, palette, spacing, borders, respon
 
 ## Application layout
 
-The global shell uses a semantic main landmark, skip-to-content link, responsive `design-container`, reusable section spacing and stable section identifiers. The active structural order is `home`, `about`, `skills`, `education`, `certifications`, `projects`, `experience`, `contact`; Education and Credentials remain visible during local development even when their data arrays are empty. The active application includes the floating responsive navigation, CSS cinematic space environment, hero composition and structural placeholder sections. The planet visual remains deferred and is not rendered.
+The global shell uses a semantic main landmark, skip-to-content link, responsive `design-container`, reusable section spacing and stable section identifiers. The active structural order is `home`, `about`, `skills`, `education`, `certifications`, `projects`, `experience`, `contact`; Education and Credentials remain visible during local development even when their data arrays are empty. The active application includes the floating responsive navigation, CSS cinematic space environment, hero composition, the implemented Mission Archives section and the structural Flight Path and Contact placeholders. The planet visual remains deferred and is not rendered.
 
 The floating navigation uses the existing Graphite/Obsidian surfaces, subtle borders, restrained backdrop blur and Cosmic Blue for the “Let’s Talk” action. It collapses to an accessible disclosure menu at the medium breakpoint without adding glassmorphism or unrelated visual effects.
 
@@ -73,6 +73,22 @@ Cinematic space hero, oversized animated professional typography, floating navig
 The `04 / ACADEMIC JOURNEY` Education section sits between Skills and Projects. Its vertical timeline uses existing editorial borders, Cosmic Blue nodes and restrained spacing; the public entry list remains empty until the proposed academic records are verified.
 
 The `05 / PROFESSIONAL CREDENTIALS` section follows Education and uses restrained horizontal credential cards with inline category icons, Graphite surfaces and conditional actions. No provisional credential records or non-functional buttons are displayed.
+
+## Phase 5.1 mission archives foundation
+
+The `06 / SELECTED WORK` Mission Archives foundation replaces the Projects reserved-section shell without adding project cards or empty-state messaging. `ProjectsSection` preserves the existing section rhythm, heading hierarchy and project anchor while the typed project data remains empty pending verified records.
+
+Phase 5.2 adds a responsive Featured Project showcase with a 55/45 editorial visual-to-information balance on desktop and a visual-first stack on mobile. Approved project media uses an aspect-ratio-stable image frame; records without approved visuals use a neutral pending-approval fallback.
+
+Phase 5.3 adds a responsive two-column Project Archive grid at tablet/desktop widths and a single-column mobile layout. Archive cards use Graphite surfaces, restrained borders, compact tags, stable visual frames and no project count or empty-state messaging when records are absent.
+
+Phase 5.4 adds minimal wrapping pill controls above populated archive grids. All Missions is the default, selected controls use Cosmic Blue emphasis, and filtered result counts and concise reset states appear only when archive records exist.
+
+Phase 5.5 adds a restrained project-details presentation at `/projects/:slug`, using the existing project visual, tags, links, spacing and motion tokens. It is intentionally concise and omits long-form case studies, separate challenge/solution sections, architecture diagrams, galleries and previous/next navigation.
+
+Phase 5.7 preserves the approved Mission Archives layout across responsive widths and records user-confirmed acceptance for the featured showcase, archive spacing, filtering, Explore Mission navigation, details appearance, Back to Missions, refresh, browser history and mobile overflow behavior.
+
+Major portfolio section headings use the shared editorial treatment: Satoshi display typography, `clamp(2.75rem, 6vw, 5.5rem)`, `leading-[0.94]`, `tracking-[-0.065em]`, Lunar White text and a Cosmic Blue period, with the established eyebrow and `mt-6` supporting-description rhythm. This applies consistently to About, Skills, Education, Credentials, Mission Archives, Flight Path and Contact.
 
 ## Phase 4.7 integration
 

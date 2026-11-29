@@ -166,3 +166,59 @@
 - Reconciled README and project progress documentation with the implemented Phase 4 architecture and current deferred items.
 - Kept duplicated inline SVG icon definitions as a documented low-priority maintainability item; no application code was changed.
 
+## Unreleased — Phase 5.1
+
+- Added the typed Mission Archives project data architecture with an intentionally empty public project list.
+- Replaced only the Projects reserved shell with the `06 / SELECTED WORK` `ProjectsSection` foundation.
+- Documented the future project presentation component roadmap without implementing project cards or case studies.
+
+## Unreleased — Phase 5.2
+
+- Added the reusable Featured Project showcase with conditional approved media, metadata, outcomes and actions.
+- Added a development-only labeled preview fixture while keeping public project records empty.
+- Preserved the neutral Mission Archives foundation and deferred detailed case study interaction.
+
+## Unreleased — Phase 5.3
+
+- Added reusable ProjectCard and ProjectArchive components with responsive archive-grid behavior.
+- Added four neutral development-only fixtures for visual layout testing while keeping public project data empty.
+- Reused approved visual/action utilities and deferred filtering and detailed case studies.
+
+## Unreleased — Phase 5.4
+
+- Added derived, controlled project-category filtering with All Missions reset behavior and accessible result counts.
+- Preserved featured-project independence and empty public project behavior.
+- Extended the development-only archive preview with interactive category filtering fixtures.
+
+## Unreleased — Phase 5.5
+
+- Added a lazy-loaded dependency-free `/projects/:slug` project details experience with concise professional content sections.
+- Connected valid Explore Mission actions and added branded invalid-slug handling.
+- Replaced the prior long-form case-study direction with a lightweight details scope; advanced architecture and technology visualization remain deferred.
+
+## Unreleased — Phase 5.7
+
+- Audited Mission Archives responsiveness, route safety, accessibility, animation and bundle composition.
+- Added safe malformed-slug handling and route document-title/focus management.
+- Recorded nine user-confirmed browser acceptance checks; Phase 5.6 advanced architecture visualization remains skipped.
+
+## Unreleased — Phase 5.2.1
+
+- Standardized Mission Archives, Flight Path and Contact headings with the approved major section typography and Cosmic Blue period treatment.
+
+## Unreleased — Phase 5.8.2
+
+- Corrected documentation to describe Mission Archives as implemented, including its typed data model, showcase, archive cards, filtering, development previews and lazy-loaded simplified details route.
+- Distinguished the Flight Path and Let's Connect structural placeholders from the implemented Mission Archives section.
+- Clarified the superseded long-form case-study scope, the intentionally skipped Phase 5.6 architecture visualization, pending professional project content and outstanding browser/performance verification.
+
+## Unreleased — Phase 5.8.3
+
+- Added a lightweight AJ. SVG favicon using the approved Obsidian, Lunar White and Cosmic Blue palette.
+- Corrected narrow-screen Skills category-card intrinsic sizing so labels can wrap within their grid cells without masking overflow globally.
+
+## Unreleased — Phase 5.8.4
+
+- Recorded user-confirmed final browser acceptance for the AJ. favicon, favicon request, narrow mobile overflow, full card and description visibility, console/network cleanliness, keyboard navigation and reduced-motion behavior.
+- Marked Phase 5 implementation and acceptance testing complete pending Git integration; preserved the intentionally skipped Phase 5.6 scope and remaining deployment/content limitations.
+

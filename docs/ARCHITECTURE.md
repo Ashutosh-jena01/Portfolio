@@ -34,7 +34,7 @@ The browser calls `/api/v1/health` and `/api/v1/health/database` through the cen
 
 ## Application shell and page composition
 
-`AppShell` provides the main landmark and accessible skip link. `Container` centralizes responsive content width, while `Section` provides reusable vertical rhythm and supports either contained or full-width future environments. `PortfolioPage` composes the active order `home`, `about`, `skills`, `education`, `certifications`, `projects`, `experience`, `contact`. Education and certifications remain visible during local development even when their data lists are empty; their reusable data models keep unverified records unpublished.
+`AppShell` provides the main landmark and accessible skip link. `Container` centralizes responsive content width, while `Section` provides reusable vertical rhythm and supports either contained or full-width future environments. `PortfolioPage` composes the active order `home`, `about`, `skills`, `education`, `certifications`, `projects`, `experience`, `contact`. Education and certifications remain visible during local development even when their data lists are empty; their reusable data models keep unverified records unpublished. `ProjectsSection` now owns the `projects` anchor and foundation heading while later project content remains unpublished.
 
 The development-only design preview is selected with `/?preview=design-system` when `import.meta.env.DEV` is true. The default route always renders the portfolio page, and the API service remains unchanged.
 
@@ -73,6 +73,18 @@ Backend settings are loaded from `backend/.env` with Pydantic Settings. SQLAlche
 `education.ts` defines the reusable typed `EducationEntry` model and currently exposes an empty public record list because the proposed academic qualifications have not been verified. `EducationSection` is placed between Skills and Projects, renders a semantic ordered timeline when approved entries are available, and is intentionally omitted from the navigation configuration until its content is verified.
 
 `certifications.ts` defines the typed `Certification` model, including credential type, category, dates, optional IDs, assets and verification URLs. `CertificationsSection` follows Education and conditionally renders certificate and verification links only when approved values exist; its empty public list keeps provisional credentials unpublished.
+
+`projects.ts` defines the reusable `Project` model and supporting types for mission identity, status, category, architecture, technologies, responsibilities, features, challenges, verified outcomes, media and confidentiality. The public project array is empty. Phase 5.1 deliberately stops at `ProjectsSection`; future project presentation components are planned but not implemented.
+
+Phase 5.2 adds `FeaturedProject` as a reusable presentation component selected from featured, ordered records in `projects`. It renders approved visuals, technology tags, verified outcomes and valid actions conditionally. The development-only design preview imports a separate illustrative fixture; the public project array remains empty and the fixture is removed by the production build.
+
+Phase 5.3 adds `ProjectCard` and `ProjectArchive`. `ProjectsSection` excludes the displayed featured record from the archive and renders the grid only when archive records exist. Cards reuse the FeaturedProject visual and link utilities, preserve valid-action checks and use semantic list markup. Filtering, detailed case studies and project-specific architecture views remain deferred.
+
+Phase 5.4 adds controlled `ProjectFilters`. Categories are derived from archive records, ordered deterministically from the shared project category order, and never include unavailable categories. The featured showcase remains independent; an invalid stored category falls back to the derived All Missions view without a new effect or page navigation.
+
+Phase 5.5 adds a dependency-free `/projects/:slug` route selected by the application shell and a lazy-loaded `ProjectDetailsPage`. It renders only concise header, overview, technology, contributions, verified outcomes and valid links. Invalid slugs receive a branded not-found view; public records remain empty, while the development preview can resolve its isolated fixtures through an explicit preview query.
+
+Route pages update document titles and focus their heading; malformed encoded slugs safely resolve to the not-found view. Production hosting must provide an SPA fallback to `index.html` for direct project URL refreshes.
 
 ## Phase 4.7 integration audit
 
